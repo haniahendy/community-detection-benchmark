@@ -1,0 +1,7 @@
+dataset,seed,nodes,edges,louvain_q,louvain_communities,louvain_seconds,louvain_levels,labelprop_q,labelprop_communities,labelprop_seconds
+facebook,1,4039,88234,0.8347,16,0.34,3,0.7321,11,0.15
+facebook,2,4039,88234,0.8349,17,0.34,3,0.7319,12,0.13
+facebook,3,4039,88234,0.8347,16,0.21,3,0.7213,11,0.17
+enron,1,36692,183831,0.6174,1287,3.35,4,0.3347,1601,2.37
+enron,2,36692,183831,0.6106,1239,2.39,4,0.3412,1622,2.45
+enron,3,36692,183831,0.6235,1247,3.5,4,0.3462,1618,3.44

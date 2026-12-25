@@ -1,0 +1,117 @@
+{
+ "real": [
+  {
+   "dataset": "facebook",
+   "seed": 1,
+   "nodes": 4039,
+   "edges": 88234,
+   "louvain_q": 0.8347,
+   "louvain_communities": 16,
+   "louvain_seconds": 0.34,
+   "louvain_levels": 3,
+   "labelprop_q": 0.7321,
+   "labelprop_communities": 11,
+   "labelprop_seconds": 0.15
+  },
+  {
+   "dataset": "facebook",
+   "seed": 2,
+   "nodes": 4039,
+   "edges": 88234,
+   "louvain_q": 0.8349,
+   "louvain_communities": 17,
+   "louvain_seconds": 0.34,
+   "louvain_levels": 3,
+   "labelprop_q": 0.7319,
+   "labelprop_communities": 12,
+   "labelprop_seconds": 0.13
+  },
+  {
+   "dataset": "facebook",
+   "seed": 3,
+   "nodes": 4039,
+   "edges": 88234,
+   "louvain_q": 0.8347,
+   "louvain_communities": 16,
+   "louvain_seconds": 0.21,
+   "louvain_levels": 3,
+   "labelprop_q": 0.7213,
+   "labelprop_communities": 11,
+   "labelprop_seconds": 0.17
+  },
+  {
+   "dataset": "enron",
+   "seed": 1,
+   "nodes": 36692,
+   "edges": 183831,
+   "louvain_q": 0.6174,
+   "louvain_communities": 1287,
+   "louvain_seconds": 3.35,
+   "louvain_levels": 4,
+   "labelprop_q": 0.3347,
+   "labelprop_communities": 1601,
+   "labelprop_seconds": 2.37
+  },
+  {
+   "dataset": "enron",
+   "seed": 2,
+   "nodes": 36692,
+   "edges": 183831,
+   "louvain_q": 0.6106,
+   "louvain_communities": 1239,
+   "louvain_seconds": 2.39,
+   "louvain_levels": 4,
+   "labelprop_q": 0.3412,
+   "labelprop_communities": 1622,
+   "labelprop_seconds": 2.45
+  },
+  {
+   "dataset": "enron",
+   "seed": 3,
+   "nodes": 36692,
+   "edges": 183831,
+   "louvain_q": 0.6235,
+   "louvain_communities": 1247,
+   "louvain_seconds": 3.5,
+   "louvain_levels": 4,
+   "labelprop_q": 0.3462,
+   "labelprop_communities": 1618,
+   "labelprop_seconds": 3.44
+  }
+ ],
+ "synthetic": [
+  {
+   "dataset": "planted-1",
+   "seed": 1,
+   "nodes": 360,
+   "edges": 2964,
+   "true_communities": 6,
+   "louvain_nmi": 1.0,
+   "louvain_communities": 6,
+   "labelprop_nmi": 1.0,
+   "labelprop_communities": 6
+  },
+  {
+   "dataset": "planted-2",
+   "seed": 2,
+   "nodes": 360,
+   "edges": 2805,
+   "true_communities": 6,
+   "louvain_nmi": 1.0,
+   "louvain_communities": 6,
+   "labelprop_nmi": 1.0,
+   "labelprop_communities": 6
+  },
+  {
+   "dataset": "planted-3",
+   "seed": 3,
+   "nodes": 360,
+   "edges": 2843,
+   "true_communities": 6,
+   "louvain_nmi": 1.0,
+   "louvain_communities": 6,
+   "labelprop_nmi": 0.933,
+   "labelprop_communities": 5
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+dataset,seed,nodes,edges,true_communities,louvain_nmi,louvain_communities,labelprop_nmi,labelprop_communities
+planted-1,1,360,2964,6,1.0,6,1.0,6
+planted-2,2,360,2805,6,1.0,6,1.0,6
+planted-3,3,360,2843,6,1.0,6,0.933,5
